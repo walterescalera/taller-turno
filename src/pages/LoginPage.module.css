@@ -1,0 +1,77 @@
+.page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(180deg, #0a192f 0%, #0d141f 55%, #090e14 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 18px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.logoBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background-color: #152a45;
+  border: 1px solid rgba(40, 184, 246, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.logoTextWrap {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.02;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.logoAccent {
+  color: #28b8f6;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.header {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.description {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.65);
+}

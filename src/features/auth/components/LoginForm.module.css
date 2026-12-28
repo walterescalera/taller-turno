@@ -1,0 +1,162 @@
+.form {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+}
+
+.label {
+  align-self: flex-start;
+  text-align: left;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 10px;
+  background-color: #132030;
+  border: 1px solid #2b415a;
+  color: #ffffff;
+  padding: 13px 14px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: #28b8f6;
+}
+
+.inputWithToggle {
+  padding-right: 76px;
+}
+
+.inputError {
+  border-color: #ff6b6b;
+}
+
+.passwordWrap {
+  position: relative;
+}
+
+.toggleBtn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #28b8f6;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.optionsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+}
+
+.linkBtn {
+  background: transparent;
+  border: none;
+  color: #28b8f6;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.errorText {
+  margin: 0;
+  font-size: 13px;
+  color: #ff6b6b;
+}
+
+.submitBtn {
+  margin-top: 4px;
+  height: 52px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg, #1a6bff 0%, #18d5fa 100%);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(24, 213, 250, 0.25);
+}
+
+.submitBtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.dividerRow {
+  margin: 8px 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dividerLine {
+  flex: 1;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.dividerText {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.socialGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.socialBtn {
+  padding: 13px;
+  border-radius: 10px;
+  background-color: #132030;
+  border: 1px solid #2b415a;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footerText {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.footerLink {
+  background: transparent;
+  border: none;
+  color: #28b8f6;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+}
