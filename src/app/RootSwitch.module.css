@@ -1,0 +1,23 @@
+.switchWrapper {
+  position: fixed;
+  top: 8px;
+  right: 8px;
+  z-index: 9999;
+}
+
+.switchButton {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #28B8F6;
+  background-color: #0D1F38;
+  color: #FFFFFF;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.pausedView {
+  padding: 24px;
+  color: #FFFFFF;
+  background-color: #0A192F;
+  min-height: 100vh;
+}

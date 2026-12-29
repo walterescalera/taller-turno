@@ -1,7 +1,19 @@
 import LoginForm from "../features/auth/components/LoginForm";
 import styles from "./LoginPage.module.css";
 
-export default function LoginPage() {
+export default function LoginPage({ onLoginSuccess }) {
+  const handleSuccess = (authResult) => {
+    const role =
+      authResult?.role ??
+      authResult?.user?.role ??
+      "admin";
+
+    onLoginSuccess?.({
+      ...(typeof authResult === "object" && authResult !== null ? authResult : {}),
+      role,
+    });
+  };
+
   return (
     <main className={styles.page}>
       <section className={styles.card}>
@@ -26,12 +38,10 @@ export default function LoginPage() {
         </div>
 
         <LoginForm
-          onSuccess={() => {
-            // TODO: navegar a DashboardPage
-          }}
+          onSuccess={handleSuccess}
           onForgotPassword={() => {}}
           onRegister={() => {}}
-          onOAuthLogin={() => {}}
+          onOAuthLogin={handleSuccess}
         />
       </section>
     </main>
